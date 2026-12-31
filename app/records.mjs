@@ -136,4 +136,5 @@ export const records = [
   ["Africa/Bissau","GW",""],
   ["America/Guyana","GY",""],
   ["Asia/Hong_Kong","HK",""],
+  ["America/Tegucigalpa","HN",""],
 ];
