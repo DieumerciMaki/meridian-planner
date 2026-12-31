@@ -81,4 +81,5 @@ export const records = [
   ["America/Rankin_Inlet","CA","Central - NU (central)"],
   ["America/Regina","CA","CST - SK (most areas)"],
   ["America/Swift_Current","CA","CST - SK (midwest)"],
+  ["America/Edmonton","CA","Mountain - AB, BC(E), NT(E), SK(W)"],
 ];
