@@ -112,4 +112,5 @@ export const records = [
   ["Pacific/Galapagos","EC","Galápagos Islands"],
   ["Europe/Tallinn","EE",""],
   ["Africa/Cairo","EG",""],
+  ["Africa/El_Aaiun","EH",""],
 ];
