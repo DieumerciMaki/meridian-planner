@@ -275,4 +275,5 @@ export const records = [
   ["Pacific/Tongatapu","TO",""],
   ["Europe/Istanbul","TR",""],
   ["Asia/Taipei","TW",""],
+  ["Europe/Kyiv","UA","most of Ukraine"],
 ];
