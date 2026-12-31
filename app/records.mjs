@@ -152,4 +152,5 @@ export const records = [
   ["America/Jamaica","JM",""],
   ["Asia/Amman","JO",""],
   ["Africa/Nairobi","KE,DJ,ER,ET,KM,MG,SO,TZ,UG,YT",""],
+  ["Asia/Bishkek","KG",""],
 ];
