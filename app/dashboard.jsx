@@ -59,7 +59,7 @@ export default function Dashboard() {
     }
   }
 
-  return <>
+  return <div className="workbench">
     <section className="panel" aria-labelledby="meeting">
       <h2 id="meeting">Meeting time</h2>
       <div className="toolbar" style={{ marginTop: 16 }}>
@@ -70,7 +70,7 @@ export default function Dashboard() {
       <div className="table"><table><thead><tr><th scope="col">Time zone</th><th scope="col">Local date and time</th><th scope="col">Action</th></tr></thead><tbody>
         {zones.map((zone, i) => <tr key={zone}><th scope="row">{city(zone)}<br/><small className="muted mono">{zone}</small></th>
           <td className="mono">{times[i]?.[1] || "Set a UTC time"}</td>
-          <td><button aria-label={"Remove " + city(zone)} onClick={() => {setZones(zones.filter(value => value !== zone));setNotice("");}}>Remove</button></td>
+          <td><button className="remove-zone" aria-label={"Remove " + city(zone)} onClick={() => {setZones(zones.filter(value => value !== zone));setNotice("");}}>Remove</button></td>
         </tr>)}
       </tbody></table></div>
       <p className="result" role="status">{notice || (zones.length ? "Offsets use the rules in your browser for the selected date." : "Add a time zone below.")}</p>
@@ -87,5 +87,5 @@ export default function Dashboard() {
       </div>
       {zones.length >= 10 && <p className="result">Remove a zone to add another.</p>}
     </section>
-  </>;
+  </div>;
 }
