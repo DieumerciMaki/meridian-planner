@@ -199,4 +199,5 @@ export const records = [
   ["Africa/Windhoek","NA",""],
   ["Pacific/Noumea","NC",""],
   ["Pacific/Norfolk","NF",""],
+  ["Africa/Lagos","NG,AO,BJ,CD,CF,CG,CM,GA,GQ,NE","West Africa Time"],
 ];
