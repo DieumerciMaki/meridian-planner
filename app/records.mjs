@@ -93,4 +93,5 @@ export const records = [
   ["Africa/Abidjan","CI,BF,GH,GM,GN,IS,ML,MR,SH,SL,SN,TG",""],
   ["Pacific/Rarotonga","CK",""],
   ["America/Santiago","CL","most of Chile"],
+  ["America/Coyhaique","CL","Aysén Region"],
 ];
