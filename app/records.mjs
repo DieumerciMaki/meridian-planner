@@ -63,4 +63,5 @@ export const records = [
   ["America/Santarem","BR","Pará (west)"],
   ["America/Porto_Velho","BR","Rondônia"],
   ["America/Boa_Vista","BR","Roraima"],
+  ["America/Manaus","BR","Amazonas (east)"],
 ];
