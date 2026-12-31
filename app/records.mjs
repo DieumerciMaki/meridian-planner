@@ -307,4 +307,5 @@ export const records = [
   ["America/Montevideo","UY",""],
   ["Asia/Samarkand","UZ","Uzbekistan (west)"],
   ["Asia/Tashkent","UZ","Uzbekistan (east)"],
+  ["America/Caracas","VE",""],
 ];
