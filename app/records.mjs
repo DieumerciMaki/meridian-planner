@@ -230,4 +230,5 @@ export const records = [
   ["Europe/Belgrade","RS,BA,HR,ME,MK,SI",""],
   ["Europe/Kaliningrad","RU","MSK-01 - Kaliningrad"],
   ["Europe/Moscow","RU","MSK+00 - Moscow area"],
+  ["Europe/Simferopol","RU,UA","Crimea"],
 ];
