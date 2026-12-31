@@ -273,4 +273,5 @@ export const records = [
   ["Asia/Ashgabat","TM",""],
   ["Africa/Tunis","TN",""],
   ["Pacific/Tongatapu","TO",""],
+  ["Europe/Istanbul","TR",""],
 ];
