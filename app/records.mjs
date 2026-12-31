@@ -225,4 +225,5 @@ export const records = [
   ["Atlantic/Azores","PT","Azores"],
   ["Pacific/Palau","PW",""],
   ["America/Asuncion","PY",""],
+  ["Asia/Qatar","QA,BH",""],
 ];
