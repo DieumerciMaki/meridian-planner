@@ -245,4 +245,5 @@ export const records = [
   ["Asia/Novokuznetsk","RU","MSK+04 - Kemerovo"],
   ["Asia/Krasnoyarsk","RU","MSK+04 - Krasnoyarsk area"],
   ["Asia/Irkutsk","RU","MSK+05 - Irkutsk, Buryatia"],
+  ["Asia/Chita","RU","MSK+06 - Zabaykalsky"],
 ];
