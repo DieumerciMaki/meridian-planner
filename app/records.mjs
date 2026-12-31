@@ -223,4 +223,5 @@ export const records = [
   ["Europe/Lisbon","PT","Portugal (mainland)"],
   ["Atlantic/Madeira","PT","Madeira Islands"],
   ["Atlantic/Azores","PT","Azores"],
+  ["Pacific/Palau","PW",""],
 ];
