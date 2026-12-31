@@ -276,4 +276,5 @@ export const records = [
   ["Europe/Istanbul","TR",""],
   ["Asia/Taipei","TW",""],
   ["Europe/Kyiv","UA","most of Ukraine"],
+  ["America/Detroit","US","Eastern - MI (most areas)"],
 ];
