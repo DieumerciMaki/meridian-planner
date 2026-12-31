@@ -129,4 +129,5 @@ export const records = [
   ["America/Danmarkshavn","GL","National Park (east coast)"],
   ["America/Scoresbysund","GL","Scoresbysund/Ittoqqortoormiit"],
   ["America/Thule","GL","Thule/Pituffik"],
+  ["Europe/Athens","GR",""],
 ];
