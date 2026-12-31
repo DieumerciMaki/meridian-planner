@@ -122,4 +122,5 @@ export const records = [
   ["Pacific/Kosrae","FM","Kosrae"],
   ["Atlantic/Faroe","FO",""],
   ["Europe/Paris","FR,MC",""],
+  ["Asia/Tbilisi","GE",""],
 ];
