@@ -183,4 +183,5 @@ export const records = [
   ["Indian/Mauritius","MU",""],
   ["Indian/Maldives","MV,TF","Kerguelen, St Paul I, Amsterdam I"],
   ["America/Mexico_City","MX","Central Mexico"],
+  ["America/Cancun","MX","Quintana Roo"],
 ];
