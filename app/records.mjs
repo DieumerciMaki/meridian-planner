@@ -131,4 +131,5 @@ export const records = [
   ["America/Thule","GL","Thule/Pituffik"],
   ["Europe/Athens","GR",""],
   ["Atlantic/South_Georgia","GS",""],
+  ["America/Guatemala","GT",""],
 ];
