@@ -53,4 +53,5 @@ export const records = [
   ["America/Noronha","BR","Atlantic islands"],
   ["America/Belem","BR","Pará (east), Amapá"],
   ["America/Fortaleza","BR","Brazil (northeast: MA, PI, CE, RN, PB)"],
+  ["America/Recife","BR","Pernambuco"],
 ];
