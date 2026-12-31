@@ -187,4 +187,5 @@ export const records = [
   ["America/Merida","MX","Campeche, Yucatán"],
   ["America/Monterrey","MX","Durango; Coahuila, Nuevo León, Tamaulipas (most areas)"],
   ["America/Matamoros","MX","Coahuila, Nuevo León, Tamaulipas (US border)"],
+  ["America/Chihuahua","MX","Chihuahua (most areas)"],
 ];
