@@ -182,4 +182,5 @@ export const records = [
   ["Europe/Malta","MT",""],
   ["Indian/Mauritius","MU",""],
   ["Indian/Maldives","MV,TF","Kerguelen, St Paul I, Amsterdam I"],
+  ["America/Mexico_City","MX","Central Mexico"],
 ];
