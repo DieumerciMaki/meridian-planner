@@ -217,4 +217,5 @@ export const records = [
   ["Europe/Warsaw","PL",""],
   ["America/Miquelon","PM",""],
   ["Pacific/Pitcairn","PN",""],
+  ["America/Puerto_Rico","PR,AG,CA,AI,AW,BL,BQ,CW,DM,GD,GP,KN,LC,MF,MS,SX,TT,VC,VG,VI","AST - QC (Lower North Shore)"],
 ];
