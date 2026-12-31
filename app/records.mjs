@@ -264,4 +264,5 @@ export const records = [
   ["Africa/Sao_Tome","ST",""],
   ["America/El_Salvador","SV",""],
   ["Asia/Damascus","SY",""],
+  ["America/Grand_Turk","TC",""],
 ];
