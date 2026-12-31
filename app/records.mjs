@@ -34,4 +34,5 @@ export const records = [
   ["Australia/Lord_Howe","AU","Lord Howe Island"],
   ["Antarctica/Macquarie","AU","Macquarie Island"],
   ["Australia/Hobart","AU","Tasmania"],
+  ["Australia/Melbourne","AU","Victoria"],
 ];
