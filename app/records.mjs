@@ -149,4 +149,5 @@ export const records = [
   ["Asia/Baghdad","IQ",""],
   ["Asia/Tehran","IR",""],
   ["Europe/Rome","IT,SM,VA",""],
+  ["America/Jamaica","JM",""],
 ];
