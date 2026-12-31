@@ -80,4 +80,5 @@ export const records = [
   ["America/Resolute","CA","Central - NU (Resolute)"],
   ["America/Rankin_Inlet","CA","Central - NU (central)"],
   ["America/Regina","CA","CST - SK (most areas)"],
+  ["America/Swift_Current","CA","CST - SK (midwest)"],
 ];
