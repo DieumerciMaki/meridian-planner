@@ -98,4 +98,5 @@ export const records = [
   ["Pacific/Easter","CL","Easter Island"],
   ["Asia/Shanghai","CN","Beijing Time"],
   ["Asia/Urumqi","CN","Xinjiang Time"],
+  ["America/Bogota","CO",""],
 ];
