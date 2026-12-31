@@ -83,4 +83,5 @@ export const records = [
   ["America/Swift_Current","CA","CST - SK (midwest)"],
   ["America/Edmonton","CA","Mountain - AB, BC(E), NT(E), SK(W)"],
   ["America/Cambridge_Bay","CA","Mountain - NU (west)"],
+  ["America/Inuvik","CA","Mountain - NT (west)"],
 ];
