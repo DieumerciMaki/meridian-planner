@@ -140,4 +140,5 @@ export const records = [
   ["America/Port-au-Prince","HT",""],
   ["Europe/Budapest","HU",""],
   ["Asia/Jakarta","ID","Java, Sumatra"],
+  ["Asia/Pontianak","ID","Borneo (west, central)"],
 ];
