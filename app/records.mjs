@@ -251,4 +251,5 @@ export const records = [
   ["Asia/Vladivostok","RU","MSK+07 - Amur River"],
   ["Asia/Ust-Nera","RU","MSK+07 - Oymyakonsky"],
   ["Asia/Magadan","RU","MSK+08 - Magadan"],
+  ["Asia/Sakhalin","RU","MSK+08 - Sakhalin Island"],
 ];
