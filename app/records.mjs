@@ -120,4 +120,5 @@ export const records = [
   ["Pacific/Fiji","FJ",""],
   ["Atlantic/Stanley","FK",""],
   ["Pacific/Kosrae","FM","Kosrae"],
+  ["Atlantic/Faroe","FO",""],
 ];
