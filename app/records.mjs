@@ -57,4 +57,5 @@ export const records = [
   ["America/Araguaina","BR","Tocantins"],
   ["America/Maceio","BR","Alagoas, Sergipe"],
   ["America/Bahia","BR","Bahia"],
+  ["America/Sao_Paulo","BR","Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)"],
 ];
