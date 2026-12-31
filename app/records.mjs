@@ -69,4 +69,5 @@ export const records = [
   ["Asia/Thimphu","BT",""],
   ["Europe/Minsk","BY",""],
   ["America/Belize","BZ",""],
+  ["America/St_Johns","CA","Newfoundland, Labrador (SE)"],
 ];
