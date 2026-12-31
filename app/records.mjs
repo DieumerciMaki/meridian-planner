@@ -162,4 +162,5 @@ export const records = [
   ["Asia/Qyzylorda","KZ","Qyzylorda/Kyzylorda/Kzyl-Orda"],
   ["Asia/Qostanay","KZ","Qostanay/Kostanay/Kustanay"],
   ["Asia/Aqtobe","KZ","Aqtöbe/Aktobe"],
+  ["Asia/Aqtau","KZ","Mangghystaū/Mankistau"],
 ];
