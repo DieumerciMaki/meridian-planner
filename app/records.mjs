@@ -85,4 +85,5 @@ export const records = [
   ["America/Cambridge_Bay","CA","Mountain - NU (west)"],
   ["America/Inuvik","CA","Mountain - NT (west)"],
   ["America/Dawson_Creek","CA","MST - BC (Dawson Cr, Ft St John)"],
+  ["America/Fort_Nelson","CA","MST - BC (Ft Nelson)"],
 ];
