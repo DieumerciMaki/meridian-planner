@@ -239,4 +239,5 @@ export const records = [
   ["Europe/Samara","RU","MSK+01 - Samara, Udmurtia"],
   ["Asia/Yekaterinburg","RU","MSK+02 - Urals"],
   ["Asia/Omsk","RU","MSK+03 - Omsk"],
+  ["Asia/Novosibirsk","RU","MSK+04 - Novosibirsk"],
 ];
