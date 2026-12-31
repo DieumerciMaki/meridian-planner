@@ -1,0 +1,6 @@
+export const records = [
+  ["America/New_York","US","Eastern (most areas)"],
+  ["Europe/London","GB,GG,IM,JE",""],
+  ["Asia/Tokyo","JP,AU","Eyre Bird Observatory"],
+  ["Asia/Kolkata","IN",""],
+];
