@@ -292,4 +292,5 @@ export const records = [
   ["America/North_Dakota/Center","US","Central - ND (Oliver)"],
   ["America/North_Dakota/New_Salem","US","Central - ND (Morton rural)"],
   ["America/North_Dakota/Beulah","US","Central - ND (Mercer)"],
+  ["America/Denver","US","Mountain (most areas)"],
 ];
