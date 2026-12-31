@@ -16,4 +16,5 @@ export const records = [
   ["Antarctica/Palmer","AQ","Palmer"],
   ["Antarctica/Rothera","AQ","Rothera"],
   ["Antarctica/Troll","AQ","Troll"],
+  ["Antarctica/Vostok","AQ","Vostok"],
 ];
