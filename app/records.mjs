@@ -216,4 +216,5 @@ export const records = [
   ["Asia/Karachi","PK",""],
   ["Europe/Warsaw","PL",""],
   ["America/Miquelon","PM",""],
+  ["Pacific/Pitcairn","PN",""],
 ];
