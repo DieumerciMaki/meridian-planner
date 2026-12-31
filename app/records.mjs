@@ -30,4 +30,5 @@ export const records = [
   ["America/Argentina/Rio_Gallegos","AR","Santa Cruz (SC)"],
   ["America/Argentina/Ushuaia","AR","Tierra del Fuego (TF)"],
   ["Pacific/Pago_Pago","AS,UM","Midway"],
+  ["Europe/Vienna","AT",""],
 ];
