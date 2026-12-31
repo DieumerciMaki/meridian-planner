@@ -233,4 +233,5 @@ export const records = [
   ["Europe/Simferopol","RU,UA","Crimea"],
   ["Europe/Kirov","RU","MSK+00 - Kirov"],
   ["Europe/Volgograd","RU","MSK+00 - Volgograd"],
+  ["Europe/Astrakhan","RU","MSK+01 - Astrakhan"],
 ];
