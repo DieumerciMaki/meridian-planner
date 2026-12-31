@@ -96,4 +96,5 @@ export const records = [
   ["America/Coyhaique","CL","Aysén Region"],
   ["America/Punta_Arenas","CL","Magallanes Region"],
   ["Pacific/Easter","CL","Easter Island"],
+  ["Asia/Shanghai","CN","Beijing Time"],
 ];
