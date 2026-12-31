@@ -180,4 +180,5 @@ export const records = [
   ["Asia/Macau","MO",""],
   ["America/Martinique","MQ",""],
   ["Europe/Malta","MT",""],
+  ["Indian/Mauritius","MU",""],
 ];
