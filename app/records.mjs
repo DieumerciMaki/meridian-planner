@@ -101,4 +101,5 @@ export const records = [
   ["America/Bogota","CO",""],
   ["America/Costa_Rica","CR",""],
   ["America/Havana","CU",""],
+  ["Atlantic/Cape_Verde","CV",""],
 ];
