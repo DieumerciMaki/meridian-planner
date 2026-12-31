@@ -8,4 +8,5 @@ export const records = [
   ["Europe/Andorra","AD",""],
   ["Asia/Dubai","AE,OM,RE,SC,TF","Crozet"],
   ["Asia/Kabul","AF",""],
+  ["Europe/Tirane","AL",""],
 ];
