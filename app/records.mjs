@@ -175,4 +175,5 @@ export const records = [
   ["Europe/Chisinau","MD",""],
   ["Pacific/Kwajalein","MH","Kwajalein"],
   ["Asia/Yangon","MM,CC",""],
+  ["Asia/Ulaanbaatar","MN","most of Mongolia"],
 ];
