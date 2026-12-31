@@ -227,4 +227,5 @@ export const records = [
   ["America/Asuncion","PY",""],
   ["Asia/Qatar","QA,BH",""],
   ["Europe/Bucharest","RO",""],
+  ["Europe/Belgrade","RS,BA,HR,ME,MK,SI",""],
 ];
