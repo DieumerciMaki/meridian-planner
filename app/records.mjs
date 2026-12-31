@@ -138,4 +138,5 @@ export const records = [
   ["Asia/Hong_Kong","HK",""],
   ["America/Tegucigalpa","HN",""],
   ["America/Port-au-Prince","HT",""],
+  ["Europe/Budapest","HU",""],
 ];
