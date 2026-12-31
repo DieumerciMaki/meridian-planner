@@ -31,4 +31,5 @@ export const records = [
   ["America/Argentina/Ushuaia","AR","Tierra del Fuego (TF)"],
   ["Pacific/Pago_Pago","AS,UM","Midway"],
   ["Europe/Vienna","AT",""],
+  ["Australia/Lord_Howe","AU","Lord Howe Island"],
 ];
