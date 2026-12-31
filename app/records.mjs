@@ -202,4 +202,5 @@ export const records = [
   ["Africa/Lagos","NG,AO,BJ,CD,CF,CG,CM,GA,GQ,NE","West Africa Time"],
   ["America/Managua","NI",""],
   ["Asia/Kathmandu","NP",""],
+  ["Pacific/Nauru","NR",""],
 ];
