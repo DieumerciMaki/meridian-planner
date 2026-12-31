@@ -107,4 +107,5 @@ export const records = [
   ["Europe/Prague","CZ,SK",""],
   ["Europe/Berlin","DE,DK,NO,SE,SJ","most of Germany"],
   ["America/Santo_Domingo","DO",""],
+  ["Africa/Algiers","DZ",""],
 ];
