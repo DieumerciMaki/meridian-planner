@@ -68,4 +68,5 @@ export const records = [
   ["America/Rio_Branco","BR","Acre"],
   ["Asia/Thimphu","BT",""],
   ["Europe/Minsk","BY",""],
+  ["America/Belize","BZ",""],
 ];
