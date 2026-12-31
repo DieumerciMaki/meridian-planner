@@ -193,4 +193,5 @@ export const records = [
   ["America/Mazatlan","MX","Baja California Sur, Nayarit (most areas), Sinaloa"],
   ["America/Bahia_Banderas","MX","Bahía de Banderas"],
   ["America/Hermosillo","MX","Sonora"],
+  ["America/Tijuana","MX","Baja California"],
 ];
