@@ -304,4 +304,5 @@ export const records = [
   ["America/Nome","US","Alaska (west)"],
   ["America/Adak","US","Alaska - western Aleutians"],
   ["Pacific/Honolulu","US","Hawaii"],
+  ["America/Montevideo","UY",""],
 ];
