@@ -141,4 +141,5 @@ export const records = [
   ["Europe/Budapest","HU",""],
   ["Asia/Jakarta","ID","Java, Sumatra"],
   ["Asia/Pontianak","ID","Borneo (west, central)"],
+  ["Asia/Makassar","ID","Borneo (east, south), Sulawesi/Celebes, Bali, Nusa Tengarra, Timor (west)"],
 ];
