@@ -294,4 +294,5 @@ export const records = [
   ["America/North_Dakota/Beulah","US","Central - ND (Mercer)"],
   ["America/Denver","US","Mountain (most areas)"],
   ["America/Boise","US","Mountain - ID (south), OR (east)"],
+  ["America/Phoenix","US,CA","MST - AZ (most areas), Creston BC"],
 ];
