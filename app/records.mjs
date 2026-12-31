@@ -26,4 +26,5 @@ export const records = [
   ["America/Argentina/La_Rioja","AR","La Rioja (LR)"],
   ["America/Argentina/San_Juan","AR","San Juan (SJ)"],
   ["America/Argentina/Mendoza","AR","Mendoza (MZ)"],
+  ["America/Argentina/San_Luis","AR","San Luis (SL)"],
 ];
