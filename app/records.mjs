@@ -153,4 +153,5 @@ export const records = [
   ["Asia/Amman","JO",""],
   ["Africa/Nairobi","KE,DJ,ER,ET,KM,MG,SO,TZ,UG,YT",""],
   ["Asia/Bishkek","KG",""],
+  ["Pacific/Tarawa","KI,MH,TV,UM,WF","Gilberts, Marshalls, Wake"],
 ];
