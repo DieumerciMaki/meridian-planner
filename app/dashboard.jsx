@@ -25,7 +25,13 @@ export default function Dashboard() {
   const [notice, setNotice] = useState("");
   useEffect(() => {
     const hour = 60 * 60 * 1000;
-    setInstant(new Date(Math.ceil(Date.now() / hour) * hour).toISOString().slice(0, 16));
+    const params = new URLSearchParams(window.location.search);
+    const sharedTime = params.get("utc");
+    const sharedZones = [...new Set(params.getAll("zone"))].filter(zone => records.some(([id]) => id === zone)).slice(0, 10);
+    const earliestHour = new Date(Math.ceil(Date.now() / hour) * hour).toISOString().slice(0, 16);
+    setInstant(sharedTime && /^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(sharedTime) &&
+      Number.isFinite(new Date(sharedTime + "Z").getTime()) ? sharedTime : earliestHour);
+    if (sharedZones.length) setZones(sharedZones);
   }, []);
   const date = instant ? new Date(instant + "Z") : null;
   const valid = date && Number.isFinite(date.getTime());
@@ -41,6 +47,17 @@ export default function Dashboard() {
       setNotice("Meeting times copied.");
     } catch { setNotice("Select and copy the times from the table."); }
   };
+  async function share() {
+    const url = new URL(window.location.href);
+    url.search = new URLSearchParams([["utc", instant], ...zones.map(zone => ["zone", zone])]).toString();
+    try {
+      await navigator.clipboard.writeText(url.href);
+      setNotice("Meeting link copied.");
+    } catch {
+      window.history.replaceState(null, "", url.href);
+      setNotice("Copy the meeting link from your address bar.");
+    }
+  }
 
   return <>
     <section className="panel" aria-labelledby="meeting">
@@ -48,6 +65,7 @@ export default function Dashboard() {
       <div className="toolbar" style={{ marginTop: 16 }}>
         <label className="grow">Date and time in UTC<input type="datetime-local" value={instant} onChange={e => {setInstant(e.target.value); setNotice("");}} /></label>
         <button className="primary" onClick={copy} disabled={!times.length}>Copy local times</button>
+        <button onClick={share} disabled={!times.length}>Copy meeting link</button>
       </div>
       <div className="table"><table><thead><tr><th scope="col">Time zone</th><th scope="col">Local date and time</th><th scope="col">Action</th></tr></thead><tbody>
         {zones.map((zone, i) => <tr key={zone}><th scope="row">{city(zone)}<br/><small className="muted mono">{zone}</small></th>
