@@ -268,4 +268,5 @@ export const records = [
   ["Africa/Ndjamena","TD",""],
   ["Asia/Bangkok","TH,CX,KH,LA,VN","north Vietnam"],
   ["Asia/Dushanbe","TJ",""],
+  ["Pacific/Fakaofo","TK",""],
 ];
