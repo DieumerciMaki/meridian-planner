@@ -92,4 +92,5 @@ export const records = [
   ["Europe/Zurich","CH,DE,LI","Büsingen"],
   ["Africa/Abidjan","CI,BF,GH,GM,GN,IS,ML,MR,SH,SL,SN,TG",""],
   ["Pacific/Rarotonga","CK",""],
+  ["America/Santiago","CL","most of Chile"],
 ];
