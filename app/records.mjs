@@ -55,4 +55,5 @@ export const records = [
   ["America/Fortaleza","BR","Brazil (northeast: MA, PI, CE, RN, PB)"],
   ["America/Recife","BR","Pernambuco"],
   ["America/Araguaina","BR","Tocantins"],
+  ["America/Maceio","BR","Alagoas, Sergipe"],
 ];
