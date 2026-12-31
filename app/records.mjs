@@ -103,4 +103,5 @@ export const records = [
   ["America/Havana","CU",""],
   ["Atlantic/Cape_Verde","CV",""],
   ["Asia/Nicosia","CY","most of Cyprus"],
+  ["Asia/Famagusta","CY","Northern Cyprus"],
 ];
