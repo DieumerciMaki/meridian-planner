@@ -35,4 +35,5 @@ export const records = [
   ["Antarctica/Macquarie","AU","Macquarie Island"],
   ["Australia/Hobart","AU","Tasmania"],
   ["Australia/Melbourne","AU","Victoria"],
+  ["Australia/Sydney","AU","New South Wales (most areas)"],
 ];
