@@ -61,4 +61,5 @@ export const records = [
   ["America/Campo_Grande","BR","Mato Grosso do Sul"],
   ["America/Cuiaba","BR","Mato Grosso"],
   ["America/Santarem","BR","Pará (west)"],
+  ["America/Porto_Velho","BR","Rondônia"],
 ];
