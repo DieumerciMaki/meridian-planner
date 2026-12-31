@@ -159,4 +159,5 @@ export const records = [
   ["Asia/Pyongyang","KP",""],
   ["Asia/Seoul","KR",""],
   ["Asia/Almaty","KZ","most of Kazakhstan"],
+  ["Asia/Qyzylorda","KZ","Qyzylorda/Kyzylorda/Kzyl-Orda"],
 ];
