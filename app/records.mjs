@@ -20,4 +20,5 @@ export const records = [
   ["America/Argentina/Buenos_Aires","AR","Buenos Aires (BA, CF)"],
   ["America/Argentina/Cordoba","AR","most areas: CB, CC, CN, ER, FM, MN, SE, SF"],
   ["America/Argentina/Salta","AR","Salta (SA, LP, NQ, RN)"],
+  ["America/Argentina/Jujuy","AR","Jujuy (JY)"],
 ];
