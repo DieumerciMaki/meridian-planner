@@ -46,4 +46,5 @@ export const records = [
   ["Asia/Baku","AZ",""],
   ["America/Barbados","BB",""],
   ["Asia/Dhaka","BD",""],
+  ["Europe/Brussels","BE,LU,NL",""],
 ];
