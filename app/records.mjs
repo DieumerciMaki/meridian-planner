@@ -176,4 +176,5 @@ export const records = [
   ["Pacific/Kwajalein","MH","Kwajalein"],
   ["Asia/Yangon","MM,CC",""],
   ["Asia/Ulaanbaatar","MN","most of Mongolia"],
+  ["Asia/Hovd","MN","Bayan-Ölgii, Hovd, Uvs"],
 ];
