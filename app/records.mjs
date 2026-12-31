@@ -3,4 +3,5 @@ export const records = [
   ["Europe/London","GB,GG,IM,JE",""],
   ["Asia/Tokyo","JP,AU","Eyre Bird Observatory"],
   ["Asia/Kolkata","IN",""],
+  ["Pacific/Auckland","NZ,AQ","New Zealand time"],
 ];
