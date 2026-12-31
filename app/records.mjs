@@ -50,4 +50,5 @@ export const records = [
   ["Europe/Sofia","BG",""],
   ["Atlantic/Bermuda","BM",""],
   ["America/La_Paz","BO",""],
+  ["America/Noronha","BR","Atlantic islands"],
 ];
