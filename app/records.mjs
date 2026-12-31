@@ -257,4 +257,5 @@ export const records = [
   ["Asia/Anadyr","RU","MSK+09 - Bering Sea"],
   ["Asia/Riyadh","SA,AQ,KW,YE","Syowa"],
   ["Pacific/Guadalcanal","SB,FM","Pohnpei"],
+  ["Africa/Khartoum","SD",""],
 ];
