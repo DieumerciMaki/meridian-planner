@@ -298,4 +298,5 @@ export const records = [
   ["America/Los_Angeles","US","Pacific"],
   ["America/Anchorage","US","Alaska (most areas)"],
   ["America/Juneau","US","Alaska - Juneau area"],
+  ["America/Sitka","US","Alaska - Sitka area"],
 ];
