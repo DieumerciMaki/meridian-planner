@@ -45,4 +45,5 @@ export const records = [
   ["Australia/Eucla","AU","Western Australia (Eucla)"],
   ["Asia/Baku","AZ",""],
   ["America/Barbados","BB",""],
+  ["Asia/Dhaka","BD",""],
 ];
