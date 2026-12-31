@@ -178,4 +178,5 @@ export const records = [
   ["Asia/Ulaanbaatar","MN","most of Mongolia"],
   ["Asia/Hovd","MN","Bayan-Ölgii, Hovd, Uvs"],
   ["Asia/Macau","MO",""],
+  ["America/Martinique","MQ",""],
 ];
