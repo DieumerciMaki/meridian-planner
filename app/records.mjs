@@ -95,4 +95,5 @@ export const records = [
   ["America/Santiago","CL","most of Chile"],
   ["America/Coyhaique","CL","Aysén Region"],
   ["America/Punta_Arenas","CL","Magallanes Region"],
+  ["Pacific/Easter","CL","Easter Island"],
 ];
