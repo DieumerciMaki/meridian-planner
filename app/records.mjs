@@ -132,4 +132,5 @@ export const records = [
   ["Europe/Athens","GR",""],
   ["Atlantic/South_Georgia","GS",""],
   ["America/Guatemala","GT",""],
+  ["Pacific/Guam","GU,MP",""],
 ];
