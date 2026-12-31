@@ -58,4 +58,5 @@ export const records = [
   ["America/Maceio","BR","Alagoas, Sergipe"],
   ["America/Bahia","BR","Bahia"],
   ["America/Sao_Paulo","BR","Brazil (southeast: GO, DF, MG, ES, RJ, SP, PR, SC, RS)"],
+  ["America/Campo_Grande","BR","Mato Grosso do Sul"],
 ];
