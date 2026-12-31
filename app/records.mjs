@@ -25,4 +25,5 @@ export const records = [
   ["America/Argentina/Catamarca","AR","Catamarca (CT), Chubut (CH)"],
   ["America/Argentina/La_Rioja","AR","La Rioja (LR)"],
   ["America/Argentina/San_Juan","AR","San Juan (SJ)"],
+  ["America/Argentina/Mendoza","AR","Mendoza (MZ)"],
 ];
