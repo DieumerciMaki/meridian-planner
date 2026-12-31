@@ -6,4 +6,5 @@ export const records = [
   ["Pacific/Auckland","NZ,AQ","New Zealand time"],
   ["UTC","","Coordinated Universal Time"],
   ["Europe/Andorra","AD",""],
+  ["Asia/Dubai","AE,OM,RE,SC,TF","Crozet"],
 ];
