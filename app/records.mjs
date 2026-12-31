@@ -145,4 +145,5 @@ export const records = [
   ["Asia/Jayapura","ID","New Guinea (West Papua / Irian Jaya), Malukus/Moluccas"],
   ["Europe/Dublin","IE",""],
   ["Asia/Jerusalem","IL",""],
+  ["Indian/Chagos","IO",""],
 ];
