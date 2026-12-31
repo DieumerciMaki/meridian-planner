@@ -62,4 +62,5 @@ export const records = [
   ["America/Cuiaba","BR","Mato Grosso"],
   ["America/Santarem","BR","Pará (west)"],
   ["America/Porto_Velho","BR","Rondônia"],
+  ["America/Boa_Vista","BR","Roraima"],
 ];
