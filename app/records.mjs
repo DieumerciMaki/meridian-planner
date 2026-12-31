@@ -71,4 +71,5 @@ export const records = [
   ["America/Belize","BZ",""],
   ["America/St_Johns","CA","Newfoundland, Labrador (SE)"],
   ["America/Halifax","CA","Atlantic - NS (most areas), PE"],
+  ["America/Glace_Bay","CA","Atlantic - NS (Cape Breton)"],
 ];
