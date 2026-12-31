@@ -36,4 +36,5 @@ export const records = [
   ["Australia/Hobart","AU","Tasmania"],
   ["Australia/Melbourne","AU","Victoria"],
   ["Australia/Sydney","AU","New South Wales (most areas)"],
+  ["Australia/Broken_Hill","AU","New South Wales (Yancowinna)"],
 ];
