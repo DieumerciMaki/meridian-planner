@@ -17,4 +17,5 @@ export const records = [
   ["Antarctica/Rothera","AQ","Rothera"],
   ["Antarctica/Troll","AQ","Troll"],
   ["Antarctica/Vostok","AQ","Vostok"],
+  ["America/Argentina/Buenos_Aires","AR","Buenos Aires (BA, CF)"],
 ];
