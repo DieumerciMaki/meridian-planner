@@ -259,4 +259,5 @@ export const records = [
   ["Pacific/Guadalcanal","SB,FM","Pohnpei"],
   ["Africa/Khartoum","SD",""],
   ["Asia/Singapore","SG,AQ,MY","peninsular Malaysia, Concordia"],
+  ["America/Paramaribo","SR",""],
 ];
