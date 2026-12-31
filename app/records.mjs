@@ -261,4 +261,5 @@ export const records = [
   ["Asia/Singapore","SG,AQ,MY","peninsular Malaysia, Concordia"],
   ["America/Paramaribo","SR",""],
   ["Africa/Juba","SS",""],
+  ["Africa/Sao_Tome","ST",""],
 ];
