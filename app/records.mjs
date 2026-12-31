@@ -74,4 +74,5 @@ export const records = [
   ["America/Glace_Bay","CA","Atlantic - NS (Cape Breton)"],
   ["America/Moncton","CA","Atlantic - New Brunswick"],
   ["America/Goose_Bay","CA","Atlantic - Labrador (most areas)"],
+  ["America/Toronto","CA,BS","Eastern - ON & QC (most areas)"],
 ];
