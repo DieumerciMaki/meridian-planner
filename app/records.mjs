@@ -158,4 +158,5 @@ export const records = [
   ["Pacific/Kiritimati","KI","Line Islands"],
   ["Asia/Pyongyang","KP",""],
   ["Asia/Seoul","KR",""],
+  ["Asia/Almaty","KZ","most of Kazakhstan"],
 ];
