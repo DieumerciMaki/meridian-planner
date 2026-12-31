@@ -114,4 +114,5 @@ export const records = [
   ["Africa/Cairo","EG",""],
   ["Africa/El_Aaiun","EH",""],
   ["Europe/Madrid","ES","Spain (mainland)"],
+  ["Africa/Ceuta","ES","Ceuta, Melilla"],
 ];
