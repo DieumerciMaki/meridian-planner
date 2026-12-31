@@ -208,4 +208,5 @@ export const records = [
   ["America/Panama","PA,CA,KY","EST - ON (Atikokan), NU (Coral H)"],
   ["America/Lima","PE",""],
   ["Pacific/Tahiti","PF","Society Islands"],
+  ["Pacific/Marquesas","PF","Marquesas Islands"],
 ];
