@@ -170,4 +170,5 @@ export const records = [
   ["Africa/Monrovia","LR",""],
   ["Europe/Vilnius","LT",""],
   ["Europe/Riga","LV",""],
+  ["Africa/Tripoli","LY",""],
 ];
