@@ -289,4 +289,5 @@ export const records = [
   ["America/Indiana/Tell_City","US","Central - IN (Perry)"],
   ["America/Indiana/Knox","US","Central - IN (Starke)"],
   ["America/Menominee","US","Central - MI (Wisconsin border)"],
+  ["America/North_Dakota/Center","US","Central - ND (Oliver)"],
 ];
