@@ -78,4 +78,5 @@ export const records = [
   ["America/Iqaluit","CA","Eastern - NU (most areas)"],
   ["America/Winnipeg","CA","Central - ON (west), Manitoba"],
   ["America/Resolute","CA","Central - NU (Resolute)"],
+  ["America/Rankin_Inlet","CA","Central - NU (central)"],
 ];
