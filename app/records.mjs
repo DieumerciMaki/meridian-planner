@@ -190,4 +190,5 @@ export const records = [
   ["America/Chihuahua","MX","Chihuahua (most areas)"],
   ["America/Ciudad_Juarez","MX","Chihuahua (US border - west)"],
   ["America/Ojinaga","MX","Chihuahua (US border - east)"],
+  ["America/Mazatlan","MX","Baja California Sur, Nayarit (most areas), Sinaloa"],
 ];
