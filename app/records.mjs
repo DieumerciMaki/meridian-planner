@@ -214,4 +214,5 @@ export const records = [
   ["Pacific/Bougainville","PG","Bougainville"],
   ["Asia/Manila","PH",""],
   ["Asia/Karachi","PK",""],
+  ["Europe/Warsaw","PL",""],
 ];
