@@ -130,4 +130,5 @@ export const records = [
   ["America/Scoresbysund","GL","Scoresbysund/Ittoqqortoormiit"],
   ["America/Thule","GL","Thule/Pituffik"],
   ["Europe/Athens","GR",""],
+  ["Atlantic/South_Georgia","GS",""],
 ];
