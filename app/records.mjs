@@ -167,4 +167,5 @@ export const records = [
   ["Asia/Oral","KZ","West Kazakhstan"],
   ["Asia/Beirut","LB",""],
   ["Asia/Colombo","LK",""],
+  ["Africa/Monrovia","LR",""],
 ];
