@@ -295,4 +295,5 @@ export const records = [
   ["America/Denver","US","Mountain (most areas)"],
   ["America/Boise","US","Mountain - ID (south), OR (east)"],
   ["America/Phoenix","US,CA","MST - AZ (most areas), Creston BC"],
+  ["America/Los_Angeles","US","Pacific"],
 ];
