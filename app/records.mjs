@@ -283,4 +283,5 @@ export const records = [
   ["America/Indiana/Vincennes","US","Eastern - IN (Da, Du, K, Mn)"],
   ["America/Indiana/Winamac","US","Eastern - IN (Pulaski)"],
   ["America/Indiana/Marengo","US","Eastern - IN (Crawford)"],
+  ["America/Indiana/Petersburg","US","Eastern - IN (Pike)"],
 ];
