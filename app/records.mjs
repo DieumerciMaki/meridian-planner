@@ -29,4 +29,5 @@ export const records = [
   ["America/Argentina/San_Luis","AR","San Luis (SL)"],
   ["America/Argentina/Rio_Gallegos","AR","Santa Cruz (SC)"],
   ["America/Argentina/Ushuaia","AR","Tierra del Fuego (TF)"],
+  ["Pacific/Pago_Pago","AS,UM","Midway"],
 ];
