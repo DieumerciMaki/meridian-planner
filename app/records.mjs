@@ -198,4 +198,5 @@ export const records = [
   ["Africa/Maputo","MZ,BI,BW,CD,MW,RW,ZM,ZW","Central Africa Time"],
   ["Africa/Windhoek","NA",""],
   ["Pacific/Noumea","NC",""],
+  ["Pacific/Norfolk","NF",""],
 ];
