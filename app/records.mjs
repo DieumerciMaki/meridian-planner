@@ -91,4 +91,5 @@ export const records = [
   ["America/Vancouver","CA","Pacific - BC (most areas)"],
   ["Europe/Zurich","CH,DE,LI","Büsingen"],
   ["Africa/Abidjan","CI,BF,GH,GM,GN,IS,ML,MR,SH,SL,SN,TG",""],
+  ["Pacific/Rarotonga","CK",""],
 ];
