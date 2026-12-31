@@ -209,4 +209,5 @@ export const records = [
   ["America/Lima","PE",""],
   ["Pacific/Tahiti","PF","Society Islands"],
   ["Pacific/Marquesas","PF","Marquesas Islands"],
+  ["Pacific/Gambier","PF","Gambier Islands"],
 ];
