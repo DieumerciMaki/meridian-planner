@@ -195,4 +195,5 @@ export const records = [
   ["America/Hermosillo","MX","Sonora"],
   ["America/Tijuana","MX","Baja California"],
   ["Asia/Kuching","MY,BN","Sabah, Sarawak"],
+  ["Africa/Maputo","MZ,BI,BW,CD,MW,RW,ZM,ZW","Central Africa Time"],
 ];
