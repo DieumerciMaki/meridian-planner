@@ -52,4 +52,5 @@ export const records = [
   ["America/La_Paz","BO",""],
   ["America/Noronha","BR","Atlantic islands"],
   ["America/Belem","BR","Pará (east), Amapá"],
+  ["America/Fortaleza","BR","Brazil (northeast: MA, PI, CE, RN, PB)"],
 ];
