@@ -41,4 +41,5 @@ export const records = [
   ["Australia/Lindeman","AU","Queensland (Whitsunday Islands)"],
   ["Australia/Adelaide","AU","South Australia"],
   ["Australia/Darwin","AU","Northern Territory"],
+  ["Australia/Perth","AU","Western Australia (most areas)"],
 ];
