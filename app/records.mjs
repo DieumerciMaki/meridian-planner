@@ -303,4 +303,5 @@ export const records = [
   ["America/Yakutat","US","Alaska - Yakutat"],
   ["America/Nome","US","Alaska (west)"],
   ["America/Adak","US","Alaska - western Aleutians"],
+  ["Pacific/Honolulu","US","Hawaii"],
 ];
