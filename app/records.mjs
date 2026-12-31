@@ -256,4 +256,5 @@ export const records = [
   ["Asia/Kamchatka","RU","MSK+09 - Kamchatka"],
   ["Asia/Anadyr","RU","MSK+09 - Bering Sea"],
   ["Asia/Riyadh","SA,AQ,KW,YE","Syowa"],
+  ["Pacific/Guadalcanal","SB,FM","Pohnpei"],
 ];
