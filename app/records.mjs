@@ -280,4 +280,5 @@ export const records = [
   ["America/Kentucky/Louisville","US","Eastern - KY (Louisville area)"],
   ["America/Kentucky/Monticello","US","Eastern - KY (Wayne)"],
   ["America/Indiana/Indianapolis","US","Eastern - IN (most areas)"],
+  ["America/Indiana/Vincennes","US","Eastern - IN (Da, Du, K, Mn)"],
 ];
