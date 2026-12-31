@@ -297,4 +297,5 @@ export const records = [
   ["America/Phoenix","US,CA","MST - AZ (most areas), Creston BC"],
   ["America/Los_Angeles","US","Pacific"],
   ["America/Anchorage","US","Alaska (most areas)"],
+  ["America/Juneau","US","Alaska - Juneau area"],
 ];
