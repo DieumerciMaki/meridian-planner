@@ -123,4 +123,5 @@ export const records = [
   ["Atlantic/Faroe","FO",""],
   ["Europe/Paris","FR,MC",""],
   ["Asia/Tbilisi","GE",""],
+  ["America/Cayenne","GF",""],
 ];
