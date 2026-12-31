@@ -100,4 +100,5 @@ export const records = [
   ["Asia/Urumqi","CN","Xinjiang Time"],
   ["America/Bogota","CO",""],
   ["America/Costa_Rica","CR",""],
+  ["America/Havana","CU",""],
 ];
