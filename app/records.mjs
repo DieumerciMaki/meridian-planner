@@ -287,4 +287,5 @@ export const records = [
   ["America/Indiana/Vevay","US","Eastern - IN (Switzerland)"],
   ["America/Chicago","US","Central (most areas)"],
   ["America/Indiana/Tell_City","US","Central - IN (Perry)"],
+  ["America/Indiana/Knox","US","Central - IN (Starke)"],
 ];
