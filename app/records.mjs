@@ -39,4 +39,5 @@ export const records = [
   ["Australia/Broken_Hill","AU","New South Wales (Yancowinna)"],
   ["Australia/Brisbane","AU","Queensland (most areas)"],
   ["Australia/Lindeman","AU","Queensland (Whitsunday Islands)"],
+  ["Australia/Adelaide","AU","South Australia"],
 ];
