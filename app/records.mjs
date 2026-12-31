@@ -10,4 +10,5 @@ export const records = [
   ["Asia/Kabul","AF",""],
   ["Europe/Tirane","AL",""],
   ["Asia/Yerevan","AM",""],
+  ["Antarctica/Casey","AQ","Casey"],
 ];
