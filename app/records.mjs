@@ -76,4 +76,5 @@ export const records = [
   ["America/Goose_Bay","CA","Atlantic - Labrador (most areas)"],
   ["America/Toronto","CA,BS","Eastern - ON & QC (most areas)"],
   ["America/Iqaluit","CA","Eastern - NU (most areas)"],
+  ["America/Winnipeg","CA","Central - ON (west), Manitoba"],
 ];
