@@ -262,4 +262,5 @@ export const records = [
   ["America/Paramaribo","SR",""],
   ["Africa/Juba","SS",""],
   ["Africa/Sao_Tome","ST",""],
+  ["America/El_Salvador","SV",""],
 ];
