@@ -213,4 +213,5 @@ export const records = [
   ["Pacific/Port_Moresby","PG,AQ,FM","Papua New Guinea (most areas), Chuuk, Yap, Dumont d’Urville"],
   ["Pacific/Bougainville","PG","Bougainville"],
   ["Asia/Manila","PH",""],
+  ["Asia/Karachi","PK",""],
 ];
