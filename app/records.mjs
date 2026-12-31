@@ -300,4 +300,5 @@ export const records = [
   ["America/Juneau","US","Alaska - Juneau area"],
   ["America/Sitka","US","Alaska - Sitka area"],
   ["America/Metlakatla","US","Alaska - Annette Island"],
+  ["America/Yakutat","US","Alaska - Yakutat"],
 ];
