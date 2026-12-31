@@ -7,4 +7,5 @@ export const records = [
   ["UTC","","Coordinated Universal Time"],
   ["Europe/Andorra","AD",""],
   ["Asia/Dubai","AE,OM,RE,SC,TF","Crozet"],
+  ["Asia/Kabul","AF",""],
 ];
