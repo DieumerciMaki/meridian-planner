@@ -166,4 +166,5 @@ export const records = [
   ["Asia/Atyrau","KZ","Atyraū/Atirau/Gur’yev"],
   ["Asia/Oral","KZ","West Kazakhstan"],
   ["Asia/Beirut","LB",""],
+  ["Asia/Colombo","LK",""],
 ];
