@@ -189,4 +189,5 @@ export const records = [
   ["America/Matamoros","MX","Coahuila, Nuevo León, Tamaulipas (US border)"],
   ["America/Chihuahua","MX","Chihuahua (most areas)"],
   ["America/Ciudad_Juarez","MX","Chihuahua (US border - west)"],
+  ["America/Ojinaga","MX","Chihuahua (US border - east)"],
 ];
