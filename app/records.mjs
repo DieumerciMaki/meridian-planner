@@ -155,4 +155,5 @@ export const records = [
   ["Asia/Bishkek","KG",""],
   ["Pacific/Tarawa","KI,MH,TV,UM,WF","Gilberts, Marshalls, Wake"],
   ["Pacific/Kanton","KI","Phoenix Islands"],
+  ["Pacific/Kiritimati","KI","Line Islands"],
 ];
