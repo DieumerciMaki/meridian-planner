@@ -77,4 +77,5 @@ export const records = [
   ["America/Toronto","CA,BS","Eastern - ON & QC (most areas)"],
   ["America/Iqaluit","CA","Eastern - NU (most areas)"],
   ["America/Winnipeg","CA","Central - ON (west), Manitoba"],
+  ["America/Resolute","CA","Central - NU (Resolute)"],
 ];
