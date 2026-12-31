@@ -285,4 +285,5 @@ export const records = [
   ["America/Indiana/Marengo","US","Eastern - IN (Crawford)"],
   ["America/Indiana/Petersburg","US","Eastern - IN (Pike)"],
   ["America/Indiana/Vevay","US","Eastern - IN (Switzerland)"],
+  ["America/Chicago","US","Central (most areas)"],
 ];
