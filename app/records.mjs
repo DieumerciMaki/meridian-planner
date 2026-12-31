@@ -125,4 +125,5 @@ export const records = [
   ["Asia/Tbilisi","GE",""],
   ["America/Cayenne","GF",""],
   ["Europe/Gibraltar","GI",""],
+  ["America/Nuuk","GL","most of Greenland"],
 ];
